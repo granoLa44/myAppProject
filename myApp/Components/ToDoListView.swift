@@ -8,9 +8,9 @@ import SwiftUI
 
 struct ToDoListView: View {
     @State private var todos = [
-            ToDoModel(title: "Get a coffee with Michelle", isCompleted: false),
-            ToDoModel(title: "Go to the gym - HIIT workout", isCompleted: true),
-            ToDoModel(title: "Buy spinach", isCompleted: false)
+            TaskModel(title: "Get a coffee with Michelle", isCompleted: false),
+            TaskModel(title: "Go to the gym - HIIT workout", isCompleted: true),
+            TaskModel(title: "Buy spinach", isCompleted: false)
         ]
 //    [String]()
     

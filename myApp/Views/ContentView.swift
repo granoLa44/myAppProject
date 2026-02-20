@@ -11,11 +11,11 @@ struct ContentView: View {
     
     var body: some View {
         TabView {
-            Tab("Dashboard", systemImage: "house.fill") {
-                    DashboardView()
+            Tab("Home", systemImage: "house.fill") {
+                    HomeView()
                 }
             Tab("Calendar", systemImage: "calendar") {
-                    CalendarView()
+                CalendarScene()
                 }
             Tab("Goals", systemImage: "checklist.rtl") {
                     GoalsView()
